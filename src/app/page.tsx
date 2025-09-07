@@ -1,8 +1,15 @@
 import Image from "next/image";
 import styles from "./page.module.css";
+import Counter from "../features/counter/Counter";
+
+// import { Provider } from 'react-redux';
+// import store from './store';
+
+import ReduxProvider from './ReduxProvider'; // Import the ReduxProvider
 
 export default function Home() {
   return (
+    <ReduxProvider>
     <div className={styles.page}>
       <main className={styles.main}>
         <Image
@@ -89,7 +96,9 @@ export default function Home() {
           />
           Go to nextjs.org →
         </a>
+        <Counter/>
       </footer>
     </div>
+    </ReduxProvider>
   );
 }
