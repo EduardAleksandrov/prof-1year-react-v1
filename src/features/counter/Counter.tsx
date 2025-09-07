@@ -5,6 +5,7 @@ import { useDispatch, useSelector } from 'react-redux';
 import { increment, decrement, incrementAsync, decrementAsync, incrementByAmount } from '../../features/counter/counterSlice';
 import { RootState } from '../../app/store'; // Import RootState type
 import { AppDispatch } from '../../app/store'; // Import AppDispatch type
+import styles from "./Counter.module.css";
 
 const Counter: React.FC = () => {
   const dispatch: AppDispatch = useDispatch(); // Type the dispatch function
@@ -21,20 +22,21 @@ const Counter: React.FC = () => {
   return (
     <div>
       <h1>{count}</h1>
-      <button onClick={() => dispatch(increment())}>Increment</button>
-      <button onClick={() => dispatch(decrement())}>Decrement</button>
-      <button onClick={() => dispatch(incrementAsync(5))}>
+      <button className={`${styles.btn} ${styles.increment}`} onClick={() => dispatch(increment())}>Increment</button>
+      <button className={`${styles.btn} ${styles.decrement}`} onClick={() => dispatch(decrement())}>Decrement</button>
+      <button className={`${styles.btn} ${styles.incrementAsync}`} onClick={() => dispatch(incrementAsync(5))}>
         Increment Async
       </button>
-      <button onClick={() => dispatch(decrementAsync(5))}>
+      <button className={`${styles.btn} ${styles.decrementAsync}`} onClick={() => dispatch(decrementAsync(5))}>
         Decrement Async
       </button>
-            <input
+      <input
+        className={`${styles.input}`}
         type="number"
         value={incrementAmount}
         onChange={(e) => setIncrementAmount(Number(e.target.value))}
       />
-      <button onClick={handleIncrementByAmount}>Increment by Amount</button>
+      <button className={`${styles.btn} ${styles.incrementAmount}`} onClick={handleIncrementByAmount}>Increment by Amount</button>
     </div>
   );
 };

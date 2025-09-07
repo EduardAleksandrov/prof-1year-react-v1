@@ -1,0 +1,48 @@
+/* src/styles/App.css */
+.btn {
+  padding: 10px 15px;
+  margin: 5px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.increment {
+  background-color: #4caf50; /* Green */
+  color: white;
+}
+
+.decrement {
+  background-color: #f44336; /* Red */
+  color: white;
+}
+
+.increment-async {
+  background-color: #2196f3; /* Blue */
+  color: white;
+}
+
+.decrement-async {
+  background-color: #ff9800; /* Orange */
+  color: white;
+}
+
+.incrementAmount {
+  background-color: #3700ff; /* Orange */
+  color: white;
+}
+
+.input {
+  padding: 10px 15px;
+  margin: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.input:focus {
+  border-color: #2196f3; /* Blue border on focus */
+  outline: none; /* Remove default outline */
+}

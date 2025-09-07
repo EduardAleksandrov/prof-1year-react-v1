@@ -52,7 +52,11 @@ export default function Home() {
             Read our docs
           </a>
         </div>
+        <div>
+          <Counter/>
+        </div>
       </main>
+
       <footer className={styles.footer}>
         <a
           href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
@@ -96,7 +100,6 @@ export default function Home() {
           />
           Go to nextjs.org →
         </a>
-        <Counter/>
       </footer>
     </div>
     </ReduxProvider>

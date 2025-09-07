@@ -32,6 +32,9 @@
   flex-direction: column;
   gap: 32px;
   grid-row-start: 2;
+  justify-content: center; /* Centers items vertically */
+  align-items: center; 
+
 }
 
 .main ol {
